@@ -1,0 +1,14 @@
+@import url("palette.css");
+@import url("shared.css");
+
+/* Override text and background color to be a gradient */
+.background, calendar.header, .dialog-vbox, frame, 
+headerbar, menu, menubar, notebook, paned, slider, tab:checked, .toolbar {
+	background: linear-gradient(shade(@bg_color, 1.1),
+                                   shade(@bg_color, 1.05) 10%,
+                                   @bg_color 50%, 
+                                   shade(@bg_color, 0.95) 90%,
+                                   shade(@bg_color, 0.9));
+}
+
+buttonbox { background: none }

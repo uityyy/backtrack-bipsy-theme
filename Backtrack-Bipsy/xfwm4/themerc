@@ -1,0 +1,8 @@
+title_alignment=center
+full_width_title=true
+button_offset=0
+button_spacing=0
+title_offset=0
+title_vertical_offset_active=4
+title_vertical_offset_inactive=4
+show_app_icon=true

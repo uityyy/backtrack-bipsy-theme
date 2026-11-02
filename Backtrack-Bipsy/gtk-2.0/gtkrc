@@ -1,0 +1,3 @@
+gtk-color-scheme = "bg_color:#ffa8d3;base_color:#e597bd;entry_bg_color:#f8a8c6;hover_bg_color:#ffcc66;active_bg_color:#cc86a8;fg_color:#000;insensitive_fg_color:#717170;entry_fg_color:#000;selected_fg_color:#ffc8ca;selected_bg_color:#ff1593"
+
+include "shared.gtkrc"
